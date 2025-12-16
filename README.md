@@ -1,2 +1,2 @@
 # CHIP-8_Emulator
-A CHIP-8 emulator.
+A CHIP-8 emulator using sdl.
